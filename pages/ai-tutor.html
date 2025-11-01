@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المعلم الذكي - منصة منهجي</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <div data-include="../components/header.html"></div>
+
+    <main class="main-content chat-page-layout">
+
+        <div class="chat-container">
+            
+            <div class="chat-messages" id="chat-messages">
+                
+                <div class="chat-bubble assistant">
+                    <div class="bubble-icon">🤖</div>
+                    <div class="bubble-content">
+                        <p>أهلاً بك يا أحمد! أنا "المعلم الذكي" من منهجي.</p>
+                        <p>أنا هنا لأساعدك في أي سؤال يخص المناهج المصرية. اسألني عن أي شيء!</p>
+                        <div class="huawei-pangu-badge">
+                            🧠 مدعوم بـ <strong>Huawei Pangu AI Model</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-bubble user">
+                    <div class="bubble-content">
+                        <p>مرحباً، أريد تلخيصاً لدرس "الكثافة" من كتاب العلوم.</p>
+                    </div>
+                    <div class="bubble-icon">AM</div>
+                </div>
+
+                <div class="chat-bubble assistant">
+                    <div class="bubble-icon">🤖</div>
+                    <div class="bubble-content">
+                        <p>بالتأكيد! الكثافة هي "كتلة وحدة الحجوم من المادة" (ص. 10 من كتاب العلوم).</p>
+                        <p>ببساطة، لو أحضرت كيلو من الحديد وكيلو من القطن، ستجد أن كيلو الحديد "ملموم" في حجم صغير، بينما كيلو القطن "منفوش" في حجم كبير. هذا لأن كثافة الحديد أكبر من كثافة القطن.</p>
+                        <p>هل تود أن أعطيك مثالاً بمسألة حسابية؟</p>
+                    </div>
+                </div>
+
+
+            </div> <div class="suggested-prompts">
+                <button class="prompt-chip">اشرح لي قانون الكثافة</button>
+                <button class="prompt-chip">ما الفرق بين الفلزات واللا فلزات؟</button>
+                <button class="prompt-chip">لخص لي درس "الطاقة الحرارية"</button>
+            </div>
+
+            <form class="chat-input-form" id="chat-form">
+                <input type="text" id="chat-input" placeholder="اكتب سؤالك هنا..." autocomplete="off">
+                <button type="submit" class="icon-btn send-btn" aria-label="إرسال">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                        <path d="M15.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708.708L14.293 7.5H.5a.5.5 0 0 0 0 1h13.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3z"/>
+                    </svg>
+                </button>
+            </form>
+
+        </div> </main>
+
+    <div class="prototype-footer">Prototype للمسابقة | مدعوم سحابياً (تصورياً) بـ <strong>Huawei Cloud</strong></div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

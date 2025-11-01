@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - منصة منهجي</title>
+    <!-- 1. ربط Tailwind CSS عبر الـ CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 2. ربط ملف الـ CSS الإضافي -->
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        // 3. تخصيص ألوان Tailwind لتناسب "منهجي"
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        teal: {
+                            500: '#20c997', // اللون الأساسي
+                            600: '#0d9488', // (أغمق قليلاً)
+                            700: '#0f766e',
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'], // تطبيق خط القاهرة
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-100">
+
+    <div class="flex min-h-screen items-center justify-center p-4">
+        <div class="bg-white w-full max-w-md p-8 rounded-2xl shadow-lg text-center">
+            
+            <!-- اللوجو (أيقونة + نص) -->
+            <a href="#" class="flex items-center justify-center gap-2 text-4xl font-black text-teal-600 mb-2">
+                <!-- أيقونة كتاب (من Heroicons) -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-10 h-10">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18c-2.305 0-4.408.867-6 2.292m0-14.25v14.25" />
+                </svg>
+                <span>منهجي</span>
+            </a>
+            <h2 class="text-2xl font-bold text-gray-900 mb-1">تسجيل الدخول إلى حسابك</h2>
+            <p class="text-gray-600 mb-8">رحلة التعلم تبدأ هنا.</p>
+
+            <!-- الفورم -->
+            <form id="login-form" class="space-y-5">
+                <!-- البريد الإلكتروني -->
+                <div class="text-right">
+                    <label for="email" class="block mb-2 text-sm font-bold text-gray-700">البريد الإلكتروني</label>
+                    <input type="email" id="email" required 
+                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500">
+                </div>
+                
+                <!-- كلمة المرور -->
+                <div class="text-right">
+                    <label for="password" class="block mb-2 text-sm font-bold text-gray-700">كلمة المرور</label>
+                    <input type="password" id="password" required 
+                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500">
+                </div>
+
+                <!-- زر تسجيل الدخول -->
+                <button type="submit" 
+                        class="w-full py-3 px-4 bg-teal-600 text-white font-bold rounded-lg hover:bg-teal-700 transition duration-300">
+                    تسجيل الدخول
+                </button>
+                
+                <!-- فاصل "أو" -->
+                <div class="relative flex items-center py-2">
+                    <div class="flex-grow border-t border-gray-300"></div>
+                    <span class="flex-shrink mx-4 text-gray-500 text-sm">أو</span>
+                    <div class="flex-grow border-t border-gray-300"></div>
+                </div>
+
+                <!-- زر جوجل -->
+                <button type="button" 
+                        class="w-full py-3 px-4 bg-white border border-gray-300 text-gray-700 font-bold rounded-lg hover:bg-gray-50 transition duration-300 flex items-center justify-center gap-3">
+                    <!-- أيقونة جوجل SVG (بدلاً من ملف خارجي) -->
+                    <svg class="w-5 h-5" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8c-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4C12.955 4 4 12.955 4 24s8.955 20 20 20s20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"/><path fill="#FF3D00" d="M6.306 14.691l6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4C16.318 4 9.656 8.337 6.306 14.691z"/><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238C29.211 35.091 26.715 36 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"/><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303c-.792 2.237-2.231 4.166-4.087 5.571l6.19 5.238C39.73 36.548 44 30.728 44 24c0-1.341-.138-2.65-.389-3.917z"/></svg>
+                    تسجيل الدخول بـ Google
+                </button>
+
+                <p class="text-sm text-gray-600 mt-6">
+                    ليس لديك حساب؟ 
+                    <a href="#" class="font-bold text-teal-600 hover:underline">إنشاء حساب جديد</a>
+                </p>
+            </form>
+
+        </div>
+    </div>
+
+    <!-- فوتر المسابقة (Huawei Cloud) -->
+    <div class="prototype-footer">
+        Prototype للمسابقة | مدعوم سحابياً (تصورياً) بـ <strong>Huawei Cloud</strong>
+    </div>
+
+    <!-- ربط ملف الـ JavaScript (سيقوم بربط الفورم) -->
+    <script src="js/script.js"></script>
+</body>
+</html>

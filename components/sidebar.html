@@ -1,0 +1,67 @@
+<!-- --- ui-prototype/components/sidebar.html --- -->
+
+<!-- هذا الكود هو محتوى السايدبار فقط، سيتم "تضمينه" -->
+<aside class="w-64 bg-white shadow-md h-screen flex flex-col flex-shrink-0">
+    <!-- اللوجو -->
+    <div class="h-20 flex items-center justify-center border-b border-gray-200">
+        <a href="dashboard.html" class="flex items-center gap-2 text-3xl font-black text-teal-600">
+            <!-- أيقونة كتاب (من Heroicons) -->
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18c-2.305 0-4.408.867-6 2.292m0-14.25v14.25" />
+            </svg>
+            <span>منهجي</span>
+        </a>
+    </div>
+
+    <!-- قائمة الروابط -->
+    <nav class="flex-1 overflow-y-auto pt-6 space-y-2">
+        
+        <a href="dashboard.html" class="sidebar-link flex items-center py-3 px-6 text-gray-700 hover:bg-teal-600 hover:text-white group transition-all duration-200">
+            <!-- أيقونة الداشبورد -->
+            <svg class="w-6 h-6 ml-3 text-gray-500 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path></svg>
+            <span class="font-bold">لوحة التحكم</span>
+        </a>
+
+        <a href="courses.html" class="sidebar-link flex items-center py-3 px-6 text-gray-700 hover:bg-teal-600 hover:text-white group transition-all duration-200">
+            <!-- أيقونة الدورات -->
+            <svg class="w-6 h-6 ml-3 text-gray-500 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5s3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18s-3.332.477-4.5 1.253"></path></svg>
+            <span class="font-bold">دوراتي</span>
+        </a>
+        
+        <a href="progress.html" class="sidebar-link flex items-center py-3 px-6 text-gray-700 hover:bg-teal-600 hover:text-white group transition-all duration-200">
+            <!-- أيقونة التقدم -->
+            <svg class="w-6 h-6 ml-3 text-gray-500 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"></path></svg>
+            <span class="font-bold">تقدمي</span>
+        </a>
+
+        <!-- فاصل -->
+        <div class="px-6 py-4">
+            <hr class="border-gray-200">
+        </div>
+
+        <a href="ai-tutor.html" class="sidebar-link flex items-center py-3 px-6 text-gray-700 hover:bg-teal-600 hover:text-white group transition-all duration-200 relative">
+            <!-- أيقونة المعلم الذكي -->
+            <svg class="w-6 h-6 ml-3 text-gray-500 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            <span class="font-bold">المعلم الذكي</span>
+            <!-- شارة هواوي للمسابقة -->
+            <span class="absolute top-2 left-3 bg-red-600 text-white text-xs font-bold px-2 py-0.5 rounded-full shadow">Huawei AI</span>
+        </a>
+
+    </nav>
+
+    <!-- ملف المستخدم في الأسفل -->
+    <div class="border-t border-gray-200 p-4">
+        <div class="flex items-center gap-3">
+            <!-- الصورة الرمزية (placeholder) -->
+            <img class="w-10 h-10 rounded-full" src="https://placehold.co/40x40/0d9488/white?text=AM" alt="أحمد محمد">
+            <div class="flex-1">
+                <div class="font-bold text-sm text-gray-900">أحمد محمد</div>
+                <a href="profile.html" class="text-xs text-gray-600 hover:underline">عرض الملف الشخصي</a>
+            </div>
+            <!-- أيقونة الإعدادات -->
+            <a href="settings.html" class="text-gray-500 hover:text-gray-900 p-1 rounded-full hover:bg-gray-100">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+            </a>
+        </div>
+    </div>
+</aside>
